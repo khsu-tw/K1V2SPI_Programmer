@@ -37,7 +37,7 @@ The **User Guide** covers the hardware (architecture, wiring, BOM, loading the f
 |---|---|
 | `firmware/` | Bridge firmware source (XC8), prebuilt HEX, build and flash scripts |
 | `gui/` | GUI source (Python/tkinter); `Win/` and `Linux/` hold the build scripts and executables |
-| `Hardware/` | Altium project, schematic PDF, block diagram and BOM |
+| `Hardware/` | Board revision K2 (KiCad): schematic PDF, PCB layer PDF, 3D renders; block diagram and BOM template |
 | `User Manual/` | User Guide PDFs |
 
 **Building from source.** `gui/Linux/build_linux.sh` (Ubuntu) and `gui/Linux/build_linux_docker.bat` (Ubuntu build from Windows, with Docker) work from this repository alone.
